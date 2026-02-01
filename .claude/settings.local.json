@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(git -C D:/Git/text-game-rpg remote:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
